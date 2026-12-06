@@ -1,8 +1,9 @@
 {
-  "revision": 19,
-  "version": "2026.10.16.19",
-  "minVersionCode": 50,
+  "revision": 32,
+  "version": "2026.12.06.32",
+  "minVersionCode": 69,
   "bridgeVersion": 1,
   "contentModeVersion": 1,
-  "notes": "首页新增账号注册暂停公告，面向 v0.3.16 及以上版本，展示至北京时间 10 月 21 日结束。"
+  "channel": "dual",
+  "notes": "圣诞主题：午夜颂歌 × 礼物徽章，酒红渐淡背景与错落六角雪花线描。北京时间 12 月 20–26 日自动启用，到期恢复默认外观。保留黄果封面修复。"
 }

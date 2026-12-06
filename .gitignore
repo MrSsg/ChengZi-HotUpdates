@@ -1,3 +1,8 @@
 dist/
 __pycache__/
 *.pem.private
+
+*.md
+!/README.md
+.local-docs/
+ChengZi-HotUpdates/

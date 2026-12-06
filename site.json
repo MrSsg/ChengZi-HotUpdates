@@ -18,7 +18,8 @@
     "episodeFirst": "/video/{id}/",
     "episode": "/video/{id}/ep-{episode}/",
     "search": "/search/?keyword={query}",
-    "tagSitemap": "/sitemap/tag/1.xml"
+    "tagSitemap": "/sitemap/tag/1.xml",
+    "playback": "/api/videos/{id}/episodes/{episode}/playback"
   },
   "patterns": {
     "heroId": "^/video/(\\d+)/",
@@ -43,7 +44,7 @@
     "tagTitle": "h1",
     "content": "#videoInitialData",
     "detailScore": ".hg-play__scorenum, .hg-web-play__scorenum",
-    "episodeLinks": "a[href]",
+    "episodeLinks": "a[href], link[rel=canonical][href]",
     "next": ".hg-web-play [data-web-play-ep-next][href]"
   },
   "attributes": {
@@ -124,7 +125,11 @@
     "allowedHosts": [
       "pic.fisawck.cn",
       "pic.tkzdds.cn",
-      "pic.wirqed.cn"
+      "pic.wirqed.cn",
+      "pic.drleao.cn",
+      "pic.qnlycc.cn",
+      "pic.elcvgx.com",
+      "pic.adjykj.com"
     ],
     "hostRewrites": {},
     "mode": "aes-cbc",

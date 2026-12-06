@@ -1,0 +1,75 @@
+/* Loaded by the trusted theme bootstrap only during the signed theme window. */
+#app .search-form{background:var(--dock);color:var(--muted);border:1px solid var(--line)}
+#app .search-input{color:var(--text)}
+#app .search-input::placeholder{color:var(--muted)}
+#app[data-route="home"] .app-top{background:linear-gradient(180deg,#4b1627,#6b2435)}
+#app[data-route="home"] .app-top:before{content:"";position:absolute;inset:0 0 auto;height:var(--status-bar-height);background:#f6e8d6;pointer-events:none}
+html[data-theme="dark"] #app[data-route="home"] .app-top{background:linear-gradient(180deg,#241019,#361824)}
+html[data-theme="dark"] #app[data-route="home"] .app-top:before{display:none}
+#app[data-route="home"] .account-avatar{background:#874752}
+#app[data-route="home"] .account-avatar-default{filter:invert(1)}
+#app[data-route="home"] .search-form{background:#552836cf;border-color:#9d6c72;color:#efd7c4}
+#app[data-route="home"] .search-input,#app[data-route="home"] .search-input::placeholder{color:#fff2db}
+#app[data-route="home"] #scroll{
+  background-color:#fbf3e6;
+  background-image:url("christmas-linework-light.svg"),linear-gradient(180deg,#6b2435 0%,#8e3c4c 12%,#c98886 29%,#e8bdac 46%,#f2d9c2 64%,#f9ebd9 82%,#fbf3e6 100%);
+  background-size:390px 1480px,100% calc(100dvh - 65px - var(--status-bar-height));
+  background-position:center top,left top;background-repeat:no-repeat,no-repeat;background-attachment:local,local;
+}
+html[data-theme="dark"] #app[data-route="home"] #scroll{
+  background-color:#654952;
+  background-image:url("christmas-linework-dark.svg"),linear-gradient(180deg,#361824 0%,#472331 20%,#51303c 42%,#5c3d47 67%,#654952 100%);
+}
+.home-page .hero{height:216px}
+.home-page .hero-dots{height:24px}
+.home-page .hero-dots i.active{background:var(--accent)}
+.home-page .home-tag{background:#fff5e7db;color:#633039;border-color:#c9a68e}
+.home-page .all-tags-link{background:#fff5e7b8;color:#8b3441;border-color:#bb8e64}
+html[data-theme="dark"] .home-page .home-tag{background:#4a2530dd;color:#fff0db;border-color:#976b72}
+html[data-theme="dark"] .home-page .all-tags-link{background:#4a2530b8;color:#f2d29a;border-color:#ba936b}
+.home-page .continue-action{background:#fff1d9;color:#733242;border-color:#d8b58b}
+html[data-theme="dark"] .home-page .continue-action{background:#64323b;color:#fff0d5;border-color:#9d6c72}
+
+/* Keep the approved ornaments separate from the live video covers. */
+.hero-campaign{background:linear-gradient(180deg,#541928 0%,#622132 55%,#702639 100%);color:#f7e5b8}
+.hero-campaign:after{content:"";position:absolute;inset:10px;border:1px solid #b89a5c55;border-radius:9px;pointer-events:none;z-index:1}
+.hero-campaign .campaign-image{position:absolute;inset:auto 0 0 auto;width:176px;height:216px;object-fit:contain;object-position:right top}
+.hero-campaign .hero-copy{left:22px;right:auto;top:26px;bottom:auto;max-width:175px;z-index:3}
+.hero-campaign .hero-copy h2{font-family:"Noto Serif CJK SC","Source Han Serif SC","Songti SC",serif;font-size:32px;font-weight:650;line-height:1.16;letter-spacing:-.025em;white-space:pre-line;max-width:175px;margin:0 0 10px;color:#f7e5b8}
+.hero-campaign .hero-copy p{font-size:11px;line-height:1.55;max-width:175px;margin:0 0 11px;color:#f0d5c9}
+.hero-campaign .hero-action{min-height:32px;padding:8px 12px;border:0;border-radius:8px;background:#e7c785;color:#57202e;font-size:11px;font-weight:650;line-height:1.2}
+.hero-campaign .campaign-date{left:23px;bottom:13px;font-size:9px;line-height:12px;letter-spacing:.09em;color:#efd69c}
+.hero-campaign .hero-index{right:18px;bottom:15px;font-size:9px;color:#f0d7a5;z-index:3}
+.hero-campaign .hero-index b{font-size:13px;color:#f0d7a5}
+html[data-theme="dark"] .hero-campaign{background:linear-gradient(180deg,#541928 0%,#622132 55%,#702639 100%)}
+html[data-theme="dark"] .hero-campaign .hero-copy p{color:#f0d5c9}
+html[data-theme="dark"] .hero-campaign .hero-action{background:#e7c785;color:#57202e}
+html[data-theme="dark"] .hero-campaign .hero-index,html[data-theme="dark"] .hero-campaign .hero-index b{color:#f0d7a5}
+.campaign-poster{min-height:310px;background:linear-gradient(180deg,#541928,#702639)}
+.campaign-poster>img{width:176px;height:216px;inset:16px 8px auto auto;object-fit:contain}
+.campaign-poster>div{padding:32px 22px;color:#f7e5b8}
+.campaign-poster h1{font-size:32px;line-height:1.2;white-space:pre-line;max-width:175px;letter-spacing:-.025em}
+.campaign-poster p{max-width:180px;color:#f0d5c9}
+.campaign-poster span{color:#efd69c}
+
+/* Gift badges keep the established home / short / comic / library symbols. */
+#dock{height:69px;border:0;border-radius:16px;background:#fff3dd;padding:3px 6px;box-shadow:0 7px 19px #3e1d2426}
+#dock button{height:56px;gap:3px;color:#805044;font-size:10px}
+#dock .nav-icon{position:relative;width:32px;min-width:32px;height:31px;border-radius:9px;background:#efddc3;color:#a03644}
+#dock button[data-nav="adult"] .nav-icon,#dock button[data-nav="library"] .nav-icon{color:#946232}
+#dock svg{width:20px;height:20px;stroke-width:2.3}
+#dock button.active{color:#8d2d3c}
+#dock button.active .nav-icon{background:#9e2f3e;color:#fff1c4;box-shadow:0 3px 0 #6c1e2a}
+#dock button.active .nav-icon:after,#dock button.active .nav-icon:before{content:"";position:absolute;pointer-events:none;border:2px solid #d5ad5a;border-radius:50%}
+#dock button.active .nav-icon:after{top:-5px;right:10px;width:12px;height:7px;transform:rotate(22deg)}
+#dock button.active .nav-icon:before{top:-6px;right:18px;width:8px;height:5px;transform:rotate(-23deg)}
+#dock button:active{background:transparent}
+#dock button:focus-visible{outline:2px solid #b38d3f;outline-offset:0;border-radius:12px}
+html[data-theme="dark"] #dock{background:#48232d;box-shadow:0 7px 19px #160b1260}
+html[data-theme="dark"] #dock button{color:#f0d7bd}
+html[data-theme="dark"] #dock .nav-icon{background:#64323b;color:#eec19d}
+html[data-theme="dark"] #dock button[data-nav="adult"] .nav-icon,html[data-theme="dark"] #dock button[data-nav="library"] .nav-icon{color:#f1c795}
+html[data-theme="dark"] #dock button.active{color:#e8cc8e}
+html[data-theme="dark"] #dock button.active .nav-icon{background:#b83e51;color:#fff1c4}
+@media(max-width:340px){.hero-campaign .hero-copy{left:18px;max-width:155px}.hero-campaign .hero-copy h2{font-size:29px}.hero-campaign .hero-copy p{font-size:10px}.hero-campaign .campaign-image{width:155px}.hero-campaign .hero-index{right:12px}}
+@media(prefers-reduced-motion:reduce){#dock button{transition:none}#dock button:active{transform:none}}

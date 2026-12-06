@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1480" viewBox="0 0 390 1480" fill="none" stroke="#a46c4c" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="crystal-arm"><path d="M0 0v-15M-4-10l4 4 4-4M-2.5-14l2.5 2.5 2.5-2.5"/></g>
+    <g id="snowflake">
+      <use href="#crystal-arm"/><use href="#crystal-arm" transform="rotate(60)"/>
+      <use href="#crystal-arm" transform="rotate(120)"/><use href="#crystal-arm" transform="rotate(180)"/>
+      <use href="#crystal-arm" transform="rotate(240)"/><use href="#crystal-arm" transform="rotate(300)"/>
+      <path d="m0-2.5 2.16 1.25v2.5L0 2.5l-2.16-1.25v-2.5z"/>
+    </g>
+    <g id="gift"><path d="M-11-4h22v18h-22zm-2 0h26v-5h-26zm13-5v23m0-23c-11 0-12-9-6-9 4 0 6 5 6 9zm0 0c11 0 12-9 6-9-4 0-6 5-6 9z"/></g>
+    <g id="bell"><path d="M-9 5V-3a9 9 0 0 1 18 0v8l4 5h-26zm5 9a4.5 4.5 0 0 0 8 0M0-15v3"/></g>
+    <g id="star"><path d="m0-8 2.2 5.5 5.9.4-4.6 3.9 1.6 5.8L0 4.3l-5.1 3.3 1.6-5.8-4.6-3.9 5.9-.4z"/></g>
+    <g id="glint"><path d="M0-4V4M-4 0H4"/></g>
+  </defs>
+  <!-- A fixed irregular scatter avoids aligned groups and repeating bands. -->
+  <g opacity=".35">
+    <use href="#star" transform="translate(380 161) rotate(21) scale(.8)"/>
+    <use href="#gift" transform="translate(40 231) rotate(-16) scale(.65)"/>
+    <use href="#snowflake" transform="translate(279 301) rotate(13) scale(.93)"/>
+    <use href="#glint" transform="translate(9 323) rotate(16) scale(.65)"/>
+    <use href="#snowflake" transform="translate(381 413) rotate(-9) scale(.66)"/>
+    <use href="#bell" transform="translate(7 521) rotate(-18) scale(.9)"/>
+    <use href="#gift" transform="translate(352 714) rotate(12) scale(.82)"/>
+    <use href="#star" transform="translate(28 866) rotate(-12) scale(.75)"/>
+    <use href="#snowflake" transform="translate(302 924) rotate(22) scale(.7)"/>
+    <use href="#bell" transform="translate(381 1081) rotate(13) scale(.75)"/>
+    <use href="#glint" transform="translate(68 1173) rotate(12) scale(.65)"/>
+    <use href="#gift" transform="translate(13 1268) rotate(-10) scale(.7)"/>
+    <use href="#snowflake" transform="translate(338 1401) rotate(-18) scale(.88)"/>
+  </g>
+  <g stroke="#c99558" opacity=".42">
+    <use href="#glint" transform="translate(312 225) rotate(19) scale(.7)"/>
+    <use href="#star" transform="translate(371 601) rotate(-24) scale(.48)"/>
+    <use href="#glint" transform="translate(53 1004) rotate(28) scale(.8)"/>
+    <use href="#star" transform="translate(196 1331) rotate(9) scale(.55)"/>
+  </g>
+</svg>

@@ -1,23 +1,45 @@
 {
-  "enabled": false,
-  "name": "默认主题",
-  "startsAt": null,
-  "endsAt": null,
-  "light": {},
-  "dark": {},
+  "enabled": true,
+  "name": "圣诞·午夜颂歌 × 礼物徽章",
+  "startsAt": "2026-12-19T16:00:00Z",
+  "endsAt": "2026-12-26T16:00:00Z",
+  "css": "theme/christmas-2026.css",
+  "light": {
+    "--bg": "#fbf3e6",
+    "--panel": "#efdfce",
+    "--text": "#5b2930",
+    "--muted": "#71473f",
+    "--accent": "#a53646",
+    "--dock": "#fff3dd",
+    "--line": "#d4b8a2"
+  },
+  "dark": {
+    "--bg": "#24131a",
+    "--panel": "#73505a",
+    "--text": "#fff2db",
+    "--muted": "#efd6ca",
+    "--accent": "#efcd94",
+    "--dock": "#48232d",
+    "--line": "#9e7880"
+  },
   "background": {},
-  "dock": {},
+  "dock": {
+    "radiusDp": 16,
+    "heightDp": 69
+  },
   "campaigns": [
     {
-      "id": "national-day-2026",
-      "title": "欢度国庆",
-      "description": "山河锦绣，家国同庆。\n祝你国庆快乐。",
-      "artwork": "theme/national-day.svg",
-      "startsAt": "2026-10-01T00:00:00+08:00",
-      "endsAt": "2026-10-08T00:00:00+08:00",
-      "dateLabel": "2026 · 10.01",
-      "button": "共庆好时光",
-      "message": "愿这一份节日的喜悦，陪你度过轻松自在的假期。祝愿祖国繁荣昌盛，愿你与家人平安喜乐。"
+      "id": "christmas-2026",
+      "title": "今夜有光\n也有好故事",
+      "description": "灯火微亮，故事正好。\n愿你的冬夜，温暖而明亮。",
+      "artwork": "theme/christmas-midnight.svg",
+      "startsAt": "2026-12-19T16:00:00Z",
+      "endsAt": "2026-12-26T16:00:00Z",
+      "dateLabel": "MERRY CHRISTMAS · 2026",
+      "button": "开启冬夜片单",
+      "action": "discover",
+      "messageTitle": "圣诞快乐",
+      "message": "愿喜欢的故事，陪你度过温暖的冬夜。愿每一个平凡的日子，都有小小的惊喜。"
     }
   ]
 }
