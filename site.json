@@ -56,9 +56,7 @@
   },
   "categories": [
     "ai-duanju",
-    "ai-manju",
-    "ai-huanlian",
-    "ai-mogai"
+    "ai-manju"
   ],
   "categoryMap": {
     "24": "ai-duanju",
@@ -129,7 +127,8 @@
       "pic.drleao.cn",
       "pic.qnlycc.cn",
       "pic.elcvgx.com",
-      "pic.adjykj.com"
+      "pic.adjykj.com",
+      "pic.jshdwz.cn"
     ],
     "hostRewrites": {},
     "mode": "aes-cbc",
